@@ -1,4 +1,4 @@
-# 🚀 Q-Manager — Virtual Interview Queue Management System
+# Q-Manager — Virtual Interview Queue Management System
 
 Q-Manager is a full-stack **MERN** application designed to streamline virtual interview queue management. It enables recruiters or hiring managers to organize interview sessions by allowing candidates to join a queue, assigning interview slots in order, sharing meeting links, and monitoring queue performance through an analytics dashboard.
 
@@ -6,7 +6,7 @@ Developed as a college project, this application demonstrates a complete MERN st
 
 ---
 
-# 📌 Features
+# Features
 
 ## 🔐 Authentication
 - Secure Manager Registration & Login
@@ -42,10 +42,10 @@ Each queue provides detailed insights including:
 - Average Interview Duration
 
 ### Visual Analytics
-- 📈 Daily Candidate Trend (Last 7 Days)
-- 🥧 Status Distribution (Pie Chart)
-- 📊 Avg Wait Time vs Avg Interview Duration
-- 📉 Today's Interview Duration per Candidate
+-  Daily Candidate Trend (Last 7 Days)
+-  Status Distribution (Pie Chart)
+-  Avg Wait Time vs Avg Interview Duration
+-  Today's Interview Duration per Candidate
 
 ---
 
